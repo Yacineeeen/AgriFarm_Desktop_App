@@ -1,56 +1,41 @@
-🌾 AgriFarm Desktop
-AgriFarm is a powerful Java-based desktop application designed to help farmers seamlessly manage and monitor their agricultural projects with ease and precision.
+# AgriFarm Desktop — JavaFX Farm Management App
 
-🧩 Key Management Modules
-AgriFarm includes six core management systems, each tailored to address a specific aspect of modern farming:
+Java desktop application for managing a farm: crops and studies, livestock, sales, machinery, users, and subscriptions with billing. It shares its domain with the [AgriFarm web platform](https://github.com/Yacineeeen/AgriFarm_Website).
 
-🌱 Study Management
-Register and track your crops, and perform in-depth studies with expert-assigned attributes.
+> ESPRIT team project. ✏️ **To fill in:** the year, your role and the modules you built.
 
-🛒 Sales Management
-Handle product sales, track transactions, and manage customer orders efficiently.
+## Modules
 
-🐄 Animal Management
-Monitor livestock health, behavior, and status in real time.
+- **Crops & studies** — register crops and run studies with expert-assigned attributes
+- **Sales** — products, cart, orders and Stripe test payments
+- **Livestock** — animal records and statistics
+- **Users** — accounts, login, password reset by emailed code
+- **Machinery** — equipment and maintenance with technicians
+- **Subscriptions & billing** — plans and invoices
 
-👤 User Management
-Admins can create, manage, and monitor user accounts across the platform.
+Also included: email notifications (JavaMail), calendar, charts (JFreeChart), PDF export (iText), interactive map (JXMapViewer2).
 
-🚜 Machinery Management
-Organize and maintain your farming equipment with support from on-platform technicians.
+## Tech stack
 
-💳 Subscription & Billing
-Control user subscriptions and generate invoices, all handled by the admin panel.
+Java · JavaFX (FXML, JFoenix, ControlsFX) · MySQL (JDBC) · Maven · Stripe Java · JavaMail · JFreeChart · iText · JUnit 5
 
-⚙️ Features at a Glance
-AgriFarm goes beyond basic management with advanced tools designed to improve productivity and decision-making:
+## Run it locally
 
-✉️ Integrated Mailing System
+```bash
+# 1. Create the MySQL database and set the connection in the project's database utility class
+# 2. Build and run
+mvn clean javafx:run
+```
 
-📅 Calendar & Scheduling
+> ✏️ **To fill in:** the database script and the exact main class if `javafx:run` isn't configured.
 
-🤖 AI-Based Predictions
+## Screenshots
 
-📄 Automatic PDF Report Generation
+![Dashboard](https://github.com/user-attachments/assets/269901ca-c252-4e5f-bd8e-f808afaa1886)
+![Screen 2](https://github.com/user-attachments/assets/b2f4e7e9-1056-4185-b969-e6e20a88bb9d)
+![Screen 3](https://github.com/user-attachments/assets/d0b68440-fab2-439c-9004-1f9c9bd8631c)
+![Screen 4](https://github.com/user-attachments/assets/00811ae4-d5ce-4c9a-95b1-0b66f113ad7d)
 
-🔍 Dynamic Search & Sorting
+## Author
 
-🎨 Modern UI with Smooth Navigation
-
-🎯 Why AgriFarm?
-✅ Simplifies complex agricultural operations
-
-✅ Saves time and reduces manual work
-
-✅ Offers a clean, user-friendly interface
-
-✅ Designed with scalability and real-world farming challenges in mind
-
-Give your agricultural business the smart edge it deserves with AgriFarm – where technology meets tradition.
-## 🖼️ Project Screenshots
-
-### 📊 Dashboard View
-![Screenshot 2025-06-10 004949](https://github.com/user-attachments/assets/269901ca-c252-4e5f-bd8e-f808afaa1886)
-![Screenshot 2025-06-10 005644](https://github.com/user-attachments/assets/b2f4e7e9-1056-4185-b969-e6e20a88bb9d)
-![Screenshot 2025-06-10 005558](https://github.com/user-attachments/assets/d0b68440-fab2-439c-9004-1f9c9bd8631c)
-![Screenshot 2025-06-10 005457](https://github.com/user-attachments/assets/00811ae4-d5ce-4c9a-95b1-0b66f113ad7d)
+**Mohamed Yassine Abidi** — [GitHub](https://github.com/Yacineeeen) · [LinkedIn](https://www.linkedin.com/in/mohamed-yassine-abidi/)
