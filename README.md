@@ -19,9 +19,7 @@ Java desktop application for managing a farm: crops and studies, livestock, sale
 <tr><td><img src="https://github.com/user-attachments/assets/d0b68440-fab2-439c-9004-1f9c9bd8631c" width="100%" alt="Screen 3"></td><td><img src="https://github.com/user-attachments/assets/00811ae4-d5ce-4c9a-95b1-0b66f113ad7d" width="100%" alt="Screen 4"></td></tr>
 </table>
 
-<!-- ✏️ TO ADD from "Projects Github": demo video link (YouTube) -->
-
-> ESPRIT team project. ✏️ **To fill in:** the year, your role and the modules you built.
+ESPRIT team project.
 
 ## Modules
 
@@ -46,7 +44,7 @@ Java · JavaFX (FXML, JFoenix, ControlsFX) · MySQL (JDBC) · Maven · Stripe Ja
 mvn clean javafx:run
 ```
 
-> ✏️ **To fill in:** the database script and the exact main class if `javafx:run` isn't configured.
+The main class is `tools.MainFX`. The database script is not included in this repository.
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
 
