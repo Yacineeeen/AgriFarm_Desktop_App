@@ -6,7 +6,7 @@ Java desktop application for managing a farm: crops and studies, livestock, sale
 
 <img src="https://img.shields.io/badge/ESPRIT-Team_project-14B8A6?style=flat-square" alt="ESPRIT · Team project"> <img src="https://img.shields.io/badge/Java-0B2233?style=flat-square&logo=openjdk&logoColor=5EEAD4" alt="Java"> <img src="https://img.shields.io/badge/JavaFX-0B2233?style=flat-square" alt="JavaFX"> <img src="https://img.shields.io/badge/MySQL-0B2233?style=flat-square&logo=mysql&logoColor=5EEAD4" alt="MySQL"> <img src="https://img.shields.io/badge/Maven-0B2233?style=flat-square&logo=apachemaven&logoColor=5EEAD4" alt="Maven"> <img src="https://img.shields.io/badge/Stripe-0B2233?style=flat-square&logo=stripe&logoColor=5EEAD4" alt="Stripe">
 
-[Demo](#-demo) · [Modules](#modules) · [Tech stack](#tech-stack) · [Run it locally](#run-it-locally)
+[Demo](#-demo) · [My part](#my-part-crop-studies) · [Modules](#modules) · [Tech stack](#tech-stack) · [Run it locally](#run-it-locally)
 
 </div>
 
@@ -20,6 +20,15 @@ Java desktop application for managing a farm: crops and studies, livestock, sale
 </table>
 
 ESPRIT team project.
+
+## My part: crop studies
+
+I built the studies module (*gestion des études*), for both administrators and farmers.
+
+- Create, edit and delete studies that link a crop to an expert
+- Email the expert when a study is assigned
+- Search, sorting and an animated card view
+- Statistics by climate and soil type, and PDF export
 
 ## Modules
 
